@@ -1,3 +1,4 @@
+import importlib
 import pkgutil
 import sys
 
@@ -71,8 +72,8 @@ import tclCommands.TclCommandWriteGCode
 
 __all__ = []
 
-for loader, name, is_pkg in pkgutil.walk_packages(__path__):
-    module = loader.find_module(name).load_module(name)
+for finder, name, is_pkg in pkgutil.walk_packages(__path__):
+    importlib.import_module(f'.{name}', package='tclCommands')
     __all__.append(name)
 
 
