@@ -1,3 +1,8 @@
+This is yet another fork of a fork of the flatcam project. 
+
+This just includes a OSX installer/app to treat it as a 'regular' app. 
+
+
 FlatCAM BETA (c) 2019 - by Marius Stanciu
 Based on FlatCAM: 
 2D Computer-Aided PCB Manufacturing by (c) 2014-2016 Juan Pablo Caram
